@@ -1,4 +1,4 @@
-# Content Discovery in Practice: A Security SME Case Study
+# Security Content Discovery in Practice
 
 ## Executive Summary
 
@@ -142,3 +142,4 @@ Example tool outputs from my run:
 4. Noted framework hints; validated versions and admin paths
 5. Used DevTools (Inspector, Sources, Network) to capture behavior and endpoints
 6. Ran automated enumeration (ffuf/dirb/gobuster) with SecLists
+
